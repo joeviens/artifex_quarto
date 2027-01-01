@@ -1,19 +1,5 @@
 [
   {
-    "objectID": "projects/ercot.html",
-    "href": "projects/ercot.html",
-    "title": "ERCOT Price Snapshot",
-    "section": "",
-    "text": "import pandas as pd\nfrom IPython.display import display\n\n# This notebook is in projects/, one level below data/.\nprices = pd.read_csv(\"../data/ercot_spp.csv\")\nprint(f\"Downloaded {len(prices):,} observations\")\ndisplay(prices.head())\n\nDownloaded 11,520 observations\n\n\n\n\n\n\n\n\n\ninterval_start_local\ninterval_start_utc\ninterval_end_local\ninterval_end_utc\nlocation\nlocation_type\nmarket\nspp\n\n\n\n\n0\n2026-12-01 00:00:00-06:00\n2026-12-01 06:00:00+00:00\n2026-12-01 00:15:00-06:00\n2026-12-01 06:15:00+00:00\nLZ_HOUSTON\nLoad Zone\nREAL_TIME_15_MIN\n45.65\n\n\n1\n2026-12-01 00:00:00-06:00\n2026-12-01 06:00:00+00:00\n2026-12-01 00:15:00-06:00\n2026-12-01 06:15:00+00:00\nLZ_NORTH\nLoad Zone\nREAL_TIME_15_MIN\n9.35\n\n\n2\n2026-12-01 00:00:00-06:00\n2026-12-01 06:00:00+00:00\n2026-12-01 00:15:00-06:00\n2026-12-01 06:15:00+00:00\nLZ_SOUTH\nLoad Zone\nREAL_TIME_15_MIN\n23.78\n\n\n3\n2026-12-01 00:00:00-06:00\n2026-12-01 06:00:00+00:00\n2026-12-01 00:15:00-06:00\n2026-12-01 06:15:00+00:00\nLZ_WEST\nLoad Zone\nREAL_TIME_15_MIN\n1.69\n\n\n4\n2026-12-01 00:15:00-06:00\n2026-12-01 06:15:00+00:00\n2026-12-01 00:30:00-06:00\n2026-12-01 06:30:00+00:00\nLZ_HOUSTON\nLoad Zone\nREAL_TIME_15_MIN\n67.62\n\n\n\n\n\n\n\n\nprices = pd.read_csv(\"../data/ercot_spp.csv\")\nprices.head()\n\n\n\n\n\n\n\n\ninterval_start_local\ninterval_start_utc\ninterval_end_local\ninterval_end_utc\nlocation\nlocation_type\nmarket\nspp\n\n\n\n\n0\n2026-12-01 00:00:00-06:00\n2026-12-01 06:00:00+00:00\n2026-12-01 00:15:00-06:00\n2026-12-01 06:15:00+00:00\nLZ_HOUSTON\nLoad Zone\nREAL_TIME_15_MIN\n45.65\n\n\n1\n2026-12-01 00:00:00-06:00\n2026-12-01 06:00:00+00:00\n2026-12-01 00:15:00-06:00\n2026-12-01 06:15:00+00:00\nLZ_NORTH\nLoad Zone\nREAL_TIME_15_MIN\n9.35\n\n\n2\n2026-12-01 00:00:00-06:00\n2026-12-01 06:00:00+00:00\n2026-12-01 00:15:00-06:00\n2026-12-01 06:15:00+00:00\nLZ_SOUTH\nLoad Zone\nREAL_TIME_15_MIN\n23.78\n\n\n3\n2026-12-01 00:00:00-06:00\n2026-12-01 06:00:00+00:00\n2026-12-01 00:15:00-06:00\n2026-12-01 06:15:00+00:00\nLZ_WEST\nLoad Zone\nREAL_TIME_15_MIN\n1.69\n\n\n4\n2026-12-01 00:15:00-06:00\n2026-12-01 06:15:00+00:00\n2026-12-01 00:30:00-06:00\n2026-12-01 06:30:00+00:00\nLZ_HOUSTON\nLoad Zone\nREAL_TIME_15_MIN\n67.62"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "artifex_quarto",
-    "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
-  },
-  {
     "objectID": "data/ancillary_price_analysis.html",
     "href": "data/ancillary_price_analysis.html",
     "title": "Artifex",
@@ -26,6 +12,20 @@
     "title": "About",
     "section": "",
     "text": "About my site"
+  },
+  {
+    "objectID": "projects/ercot.html",
+    "href": "projects/ercot.html",
+    "title": "ERCOT Price Snapshot",
+    "section": "",
+    "text": "import pandas as pd\nfrom IPython.display import display\n\n# This notebook is in projects/, one level below data/.\nprices = pd.read_csv(\"../data/ercot_spp.csv\")\nprint(f\"Downloaded {len(prices):,} observations\")\ndisplay(prices.head())\n\nDownloaded 11,520 observations\n\n\n\n\n\n\n\n\n\ninterval_start_local\ninterval_start_utc\ninterval_end_local\ninterval_end_utc\nlocation\nlocation_type\nmarket\nspp\n\n\n\n\n0\n2026-12-02 00:00:00-06:00\n2026-12-02 06:00:00+00:00\n2026-12-02 00:15:00-06:00\n2026-12-02 06:15:00+00:00\nLZ_HOUSTON\nLoad Zone\nREAL_TIME_15_MIN\n33.56\n\n\n1\n2026-12-02 00:00:00-06:00\n2026-12-02 06:00:00+00:00\n2026-12-02 00:15:00-06:00\n2026-12-02 06:15:00+00:00\nLZ_NORTH\nLoad Zone\nREAL_TIME_15_MIN\n20.41\n\n\n2\n2026-12-02 00:00:00-06:00\n2026-12-02 06:00:00+00:00\n2026-12-02 00:15:00-06:00\n2026-12-02 06:15:00+00:00\nLZ_SOUTH\nLoad Zone\nREAL_TIME_15_MIN\n6.49\n\n\n3\n2026-12-02 00:00:00-06:00\n2026-12-02 06:00:00+00:00\n2026-12-02 00:15:00-06:00\n2026-12-02 06:15:00+00:00\nLZ_WEST\nLoad Zone\nREAL_TIME_15_MIN\n19.93\n\n\n4\n2026-12-02 00:15:00-06:00\n2026-12-02 06:15:00+00:00\n2026-12-02 00:30:00-06:00\n2026-12-02 06:30:00+00:00\nLZ_HOUSTON\nLoad Zone\nREAL_TIME_15_MIN\n33.27\n\n\n\n\n\n\n\n\nprices = pd.read_csv(\"../data/ercot_spp.csv\")\nprices.head()\n\n\n\n\n\n\n\n\ninterval_start_local\ninterval_start_utc\ninterval_end_local\ninterval_end_utc\nlocation\nlocation_type\nmarket\nspp\n\n\n\n\n0\n2026-12-02 00:00:00-06:00\n2026-12-02 06:00:00+00:00\n2026-12-02 00:15:00-06:00\n2026-12-02 06:15:00+00:00\nLZ_HOUSTON\nLoad Zone\nREAL_TIME_15_MIN\n33.56\n\n\n1\n2026-12-02 00:00:00-06:00\n2026-12-02 06:00:00+00:00\n2026-12-02 00:15:00-06:00\n2026-12-02 06:15:00+00:00\nLZ_NORTH\nLoad Zone\nREAL_TIME_15_MIN\n20.41\n\n\n2\n2026-12-02 00:00:00-06:00\n2026-12-02 06:00:00+00:00\n2026-12-02 00:15:00-06:00\n2026-12-02 06:15:00+00:00\nLZ_SOUTH\nLoad Zone\nREAL_TIME_15_MIN\n6.49\n\n\n3\n2026-12-02 00:00:00-06:00\n2026-12-02 06:00:00+00:00\n2026-12-02 00:15:00-06:00\n2026-12-02 06:15:00+00:00\nLZ_WEST\nLoad Zone\nREAL_TIME_15_MIN\n19.93\n\n\n4\n2026-12-02 00:15:00-06:00\n2026-12-02 06:15:00+00:00\n2026-12-02 00:30:00-06:00\n2026-12-02 06:30:00+00:00\nLZ_HOUSTON\nLoad Zone\nREAL_TIME_15_MIN\n33.27"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "artifex_quarto",
+    "section": "",
+    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
   },
   {
     "objectID": "projects/ercot_analysis.html",
